@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cancer Awareness & Support</title>
+  <meta name="description" content="Resources, support and donation links for cancer awareness." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1600&auto=format&fit=crop" alt="Support banner" class="hero__image"/>
+    <div class="hero__overlay">
+      <h1>Cancer Awareness & Support</h1>
+      <p>Together we can raise awareness, support patients, and share resources.</p>
+      <a class="btn" href="#contact">Contact / Volunteer</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>We provide information, emotional support, and practical resources to patients and families.</p>
+    </section>
+
+    <section id="quotes" class="card">
+      <h2>Daily Quote</h2>
+      <div id="quote-area">
+        <blockquote id="quote-text">"Loading inspiring quote..."</blockquote>
+        <cite id="quote-author"></cite>
+      </div>
+      <div class="quote-controls">
+        <button id="new-quote">New Quote</button>
+        <label>
+          <input type="checkbox" id="auto-refresh" />
+          Auto-refresh every 30s
+        </label>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact / Volunteer</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required minlength="2" />
+          <span class="error" id="err-name"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+          <span class="error" id="err-email"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+          <span class="error" id="err-message"></span>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" class="btn">Send Message</button>
+          <span id="form-success" class="success"></span>
+        </div>
+      </form>
+      <p class="note">Note: This form is client-side only (no backend).</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Cancer Awareness & Support</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
